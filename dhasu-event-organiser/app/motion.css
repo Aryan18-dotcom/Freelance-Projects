@@ -156,6 +156,31 @@ html:not(.reveal-ready) .reveal:not(.is-visible) {
   gap: 22px;
 }
 
+.footer-quote {
+  grid-column: 1 / -1;
+  margin: 0;
+  padding-top: 22px;
+  border-top: 1px solid rgba(255, 255, 255, .1);
+  color: #f6f2ea;
+  font-family: var(--font-heading);
+  font-size: clamp(24px, 4vw, 40px);
+  letter-spacing: -.04em;
+  line-height: 1.2;
+}
+
+.footer-quote em {
+  color: var(--gold);
+  font-style: normal;
+}
+
+.footer-credit a {
+  color: var(--gold);
+}
+
+.footer-credit a:hover {
+  text-decoration: underline;
+}
+
 .contact-page {
   min-height: calc(100svh - 78px);
   background:
@@ -298,6 +323,10 @@ input:focus-visible {
 @media (max-width: 760px) {
   .mobile-nav {
     display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    left: 0;
   }
 
   .mobile-nav.is-open {

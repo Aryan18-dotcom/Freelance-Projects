@@ -26,6 +26,7 @@ export default function SiteFooter() {
           <span>{business.hours}</span>
           <span>Bhandup West, Mumbai</span>
         </div>
+        <p className="footer-quote">Outwork the noise. <em>Own the night.</em></p>
       </div>
       <div className="page-shell footer-bottom">
         <span>© {new Date().getFullYear()} Dhasu Event Organiser. All rights reserved.</span>
@@ -34,7 +35,7 @@ export default function SiteFooter() {
           <Link href="/terms">Terms</Link>
           <Link href="/#home">Back to top ↑</Link>
         </nav>
-        <span className="footer-credit">Made for the moments that matter.</span>
+        <span className="footer-credit">Agency: <a href="https://sarva-infotech.vercel.app/" target="_blank" rel="noreferrer">Srava Infotech</a></span>
       </div>
     </footer>
   );
