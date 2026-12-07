@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#171a25"/><stop offset="1" stop-color="#080a10"/></linearGradient></defs>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <circle cx="1020" cy="140" r="260" fill="none" stroke="#e9b44c" stroke-opacity=".13" stroke-width="2"/>
+  <circle cx="1020" cy="140" r="190" fill="none" stroke="#e9b44c" stroke-opacity=".12" stroke-width="2"/>
+  <rect x="90" y="90" width="64" height="64" fill="none" stroke="#e9b44c" stroke-width="2"/>
+  <text x="122" y="139" font-family="Georgia,serif" font-size="52" font-weight="bold" text-anchor="middle" fill="#e9b44c">D</text>
+  <text x="90" y="285" font-family="Arial,sans-serif" font-size="24" letter-spacing="8" fill="#f6f2ea">DHASU EVENT ORGANISER</text>
+  <text x="90" y="390" font-family="Arial,sans-serif" font-size="78" font-weight="bold" fill="#f6f2ea">Make the moment</text>
+  <text x="90" y="480" font-family="Arial,sans-serif" font-size="78" font-weight="bold" fill="#e9b44c">matter.</text>
+  <text x="94" y="550" font-family="Arial,sans-serif" font-size="20" letter-spacing="3" fill="#b9b5b0">WEDDINGS · DJ · SOUND · EVENTS · MUMBAI</text>
+</svg>
