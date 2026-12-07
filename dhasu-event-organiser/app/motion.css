@@ -322,7 +322,7 @@ input:focus-visible {
 
 @media (min-width: 761px) {
   .hero {
-    min-height: 650px;
+    min-height: 710px;
   }
 
   .hero-content {
@@ -340,7 +340,6 @@ input:focus-visible {
     right: auto;
     bottom: auto;
     left: auto;
-    margin-top: 35px;
   }
 }
 

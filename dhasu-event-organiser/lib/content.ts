@@ -88,7 +88,6 @@ export const gallery = [
   { category: "Family", title: "A little more magic", image: "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=900&q=85", alt: "Party balloons and decorations" },
   { category: "Corporate", title: "Made to bring people together", image: "https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=900&q=85", alt: "Audience gathered at a live event" },
   { category: "Wedding", title: "The grand entrance", image: "https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=900&q=85", alt: "Wedding venue setup" },
-  { category: "DJ & Stage", title: "Feel every beat", image: "https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=900&q=85", alt: "Live music festival stage" },
 ];
 
 export const testimonials = [
